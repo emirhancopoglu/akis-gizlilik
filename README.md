@@ -2,10 +2,6 @@
 
 Privacy policy page for the game Akış, served with GitHub Pages. It is a static page with no build step.
 
-## Before publishing
-
-Replace `ILETISIM@ornek.com` in `index.html` with the real contact email. It appears 4 times: twice in the Turkish section and twice in the English one.
-
 ## Publishing
 
 1. Create a **public** GitHub repository named `akis-gizlilik`. The free plan serves Pages only from public repositories.
