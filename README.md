@@ -24,6 +24,7 @@ Privacy policy page for the game Akış, served with GitHub Pages. It is a stati
 - `index.html`: the policy, Turkish (`#tr`) and English (`#en`).
 - `favicon.png`, `assets/icon.png`, `assets/apple-touch-icon.png`: the game icon.
 - `assets/banner.png`: a scene from the game (S-01, Deniz's room).
+- `assets/scene-snow.png`, `assets/scene-spring.png`, `assets/scene-radio.png`: game scenes S-03, S-04, S-09 shown in the gallery under the banner.
 - `assets/fonts/PixelifySans_700Bold.ttf`: heading font, SIL Open Font License (`assets/fonts/OFL.txt`).
 - `.nojekyll`: serves the files as they are, without Jekyll.
 
